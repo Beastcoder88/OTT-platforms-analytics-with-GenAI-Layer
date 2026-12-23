@@ -13,6 +13,10 @@ https://beastcoder88-ott-platforms-analythics-w-appstreamlit-app-019vtk.streamli
 
 ## Screenshots
 
+<p align="center">
+  <img src="Screenshot 2026-12-23 171740.png" width="49%" alt="Churn dashboard" />
+  <img src="Screenshot 2026-12-23 171725.png" width="49%" alt="Viewership dashboard" />
+</p>
 
 ## Highlights
 - Star schema in MySQL: users, content, viewership ([N] users, [N] watch sessions)
