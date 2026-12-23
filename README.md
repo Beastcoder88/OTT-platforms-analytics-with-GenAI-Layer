@@ -1,4 +1,4 @@
-⁷# OTT Viewership & Subscriber Analytics, with a plain-English query assistant
+### OTT Viewership & Subscriber Analytics, with a plain-English query assistant
 
 > Independent student project. Not affiliated with or endorsed by any streaming company. All data is simulated.
 
@@ -7,6 +7,9 @@
 ## What this is
 A case study of the analytics a streaming platform's business team needs: who watches what,
 who churns, and how a live cricket event changes behavior. Inspired by large Indian OTT platforms.
+
+## streamlit web app
+https://beastcoder88-ott-platforms-analythics-w-appstreamlit-app-019vtk.streamlit.app/
 
 ## Highlights
 - Star schema in MySQL: users, content, viewership ([N] users, [N] watch sessions)
