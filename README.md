@@ -11,6 +11,13 @@ who churns, and how a live cricket event changes behavior. Inspired by large Ind
 ## streamlit web app
 https://beastcoder88-ott-platforms-analythics-w-appstreamlit-app-019vtk.streamlit.app/
 
+## Screenshots
+
+<p align="center">
+  <img src="shot1.png" width="49%" alt="OTT project screenshot 1" />
+  <img src="shot2.png" width="49%" alt="OTT project screenshot 2" />
+</p>
+
 ## Highlights
 - Star schema in MySQL: users, content, viewership ([N] users, [N] watch sessions)
 - 2-page Power BI dashboard: Overview, and Subscribers & Churn
