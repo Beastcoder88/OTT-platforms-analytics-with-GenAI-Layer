@@ -14,8 +14,8 @@ https://beastcoder88-ott-platforms-analythics-w-appstreamlit-app-019vtk.streamli
 ## Screenshots
 
 <p align="center">
-  <img src="Screenshot 2026-12-23 171740.png" width="49%" alt="Churn dashboard" />
-  <img src="Screenshot 2026-12-23 171725.png" width="49%" alt="Viewership dashboard" />
+  <img src="Streamlit screenshot1.png" width="49%" />
+  <img src="Streamlit screenshot2.png" width="49%" />
 </p>
 
 ## Highlights
