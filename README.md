@@ -13,10 +13,6 @@ https://beastcoder88-ott-platforms-analythics-w-appstreamlit-app-019vtk.streamli
 
 ## Screenshots
 
-<p align="center">
-  <img src="shot1.png" width="49%" alt="OTT project screenshot 1" />
-  <img src="shot2.png" width="49%" alt="OTT project screenshot 2" />
-</p>
 
 ## Highlights
 - Star schema in MySQL: users, content, viewership ([N] users, [N] watch sessions)
